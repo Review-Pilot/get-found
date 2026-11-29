@@ -412,6 +412,12 @@ def home():
     <p class="lead">Your customers are searching right now, on Google, on the map and in tools like ChatGPT. We make sure it&rsquo;s your business they find, trust and choose.</p>
     <div class="btn-row center"><a class="btn" href="/audit/">{CTA}</a><a class="btn ghost" href="/services/">See services &amp; pricing</a></div>
     <p class="tagline">Get Found. Get Chosen. <span>Grow.</span></p>
+    <figure class="hero-video">
+      <video controls playsinline preload="none" poster="/assets/video/welcome-poster.webp" width="1280" height="720" aria-label="Welcome to Get Found, a video introduction from Isabella">
+        <source src="/assets/video/welcome-get-found.mp4" type="video/mp4">
+        Your browser can&rsquo;t play this video. <a href="/assets/video/welcome-get-found.mp4">Download it here</a>.
+      </video>
+    </figure>
   </div>
 </section>
 
@@ -1055,7 +1061,7 @@ def seo_files():
         "/*\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n  X-Frame-Options: SAMEORIGIN\n"
         "  Permissions-Policy: camera=(), microphone=(), geolocation=()\n\n"
         "/assets/css/*\n  Cache-Control: public, max-age=31536000, immutable\n/assets/js/*\n  Cache-Control: public, max-age=31536000, immutable\n"
-        "/assets/fonts/*\n  Cache-Control: public, max-age=31536000, immutable\n/assets/img/*\n  Cache-Control: public, max-age=86400\n",
+        "/assets/fonts/*\n  Cache-Control: public, max-age=31536000, immutable\n/assets/img/*\n  Cache-Control: public, max-age=86400\n/assets/video/*\n  Cache-Control: public, max-age=86400\n",
         encoding="utf-8")
 
 

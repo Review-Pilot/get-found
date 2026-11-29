@@ -304,5 +304,9 @@ textarea { min-height: 140px; resize: vertical; }
 .steps-list { padding-left: 1.2em; }
 .steps-list li { margin-bottom: .8rem; }
 
-.card-img { width: calc(100% + 64px); max-width: none; margin: -32px -32px 20px; border-radius: var(--radius-lg) var(--radius-lg) 0 0; height: 150px; object-fit: cover; object-position: center; }
-@media (max-width: 900px) { .card-img { height: 130px; } }
+.card-img { width: calc(100% + 64px); max-width: none; height: auto; margin: -32px -32px 20px; border-radius: var(--radius-lg) var(--radius-lg) 0 0; display: block; }
+
+/* Welcome video in the home hero */
+.hero-video { margin: 2.2rem auto 0; max-width: 880px; border-radius: 18px; overflow: hidden; background: #000; box-shadow: 0 30px 70px rgba(0,0,0,.6), 0 0 0 1px rgba(255,255,255,.14), 0 0 60px rgba(35,61,255,.35); }
+.hero-video video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; background: #000; }
+#top.hero { padding-bottom: clamp(110px, 12vw, 150px); }
