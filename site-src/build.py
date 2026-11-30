@@ -358,6 +358,43 @@ def chatgpt_proof(heading_level="h2"):
 </section>"""
 
 
+def african_proof_screenshot():
+    """Second real ChatGPT result: African Welcome Safaris (30 Nov 2026), light section for the home page."""
+    return f"""<section class="section alt" id="ai-proof-2">
+  <div class="container split reverse" style="align-items:center">
+    <div>
+      <span class="eyebrow">Another real result</span>
+      <h2>African Welcome Safaris made ChatGPT&rsquo;s top five.</h2>
+      <p class="lead">We asked ChatGPT for the top Cape Town safari companies. Our client <strong>African Welcome Safaris</strong> came up in the list, recommended for its highly personalised service.</p>
+      <p>That&rsquo;s what AI search visibility looks like for a local business: when customers ask, you&rsquo;re one of the names they hear. It&rsquo;s the kind of result our Local SEO and AI SEO work is built to earn.</p>
+      <p class="fine" style="color:var(--muted)">A real example from 30 November 2026. AI answers change, so this is an example, not a guaranteed outcome.</p>
+      <div class="btn-row"><a class="btn" href="/audit/">{CTA}</a><a class="btn ghost" href="/services/#seo-ai-seo">See SEO + AI SEO</a></div>
+    </div>
+    <figure class="shot">
+      <div class="bar"><i></i><i></i><i></i><span>Real ChatGPT answer &middot; 30 November 2026</span></div>
+      <img src="/assets/img/chatgpt-african-welcome-safaris.webp" width="972" height="564" alt="ChatGPT answer listing the top 5 Cape Town safari companies. African Welcome Safaris is listed third and highlighted." loading="lazy">
+    </figure>
+  </div>
+</section>"""
+
+
+def african_proof_graphic():
+    """Designed graphic version of the same result, for the Services page."""
+    return f"""<section class="section alt" id="ai-proof-2">
+  <div class="container split" style="align-items:center">
+    <figure class="gfx"><img src="/assets/img/ai-proof-african-welcome-safaris.webp" width="900" height="1125" alt="Our client African Welcome Safaris made the top five in ChatGPT. ChatGPT result for top 5 Cape Town safari companies, 30 November 2026." loading="lazy"></figure>
+    <div>
+      <span class="eyebrow">AI search in action</span>
+      <h2>Real clients. Real AI search results.</h2>
+      <p class="lead">African Welcome Safaris appeared third in ChatGPT&rsquo;s answer when asked for the top Cape Town safari companies.</p>
+      <p>Customers now ask AI who to choose. Our SEO + AI SEO package is built to put your business in those answers: consistent listings, strong reviews, clear answers on your website and monthly AI search optimisation.</p>
+      <p class="fine" style="color:var(--muted)">One search result recorded on 30 November 2026. AI answers can change, so this is an example, not a guaranteed outcome.</p>
+      <div class="btn-row"><a class="btn" href="/audit/">{CTA}</a></div>
+    </div>
+  </div>
+</section>"""
+
+
 POSTS_SORTED = sorted(POSTS, key=lambda p: p["published"], reverse=True)
 
 # --------------------------------------------------------------------------- pages
@@ -487,6 +524,8 @@ def home():
 
 {chatgpt_proof()}
 
+{african_proof_screenshot()}
+
 <section class="section alt" id="reviews">
   <div class="container">
     <div class="section-head"><span class="eyebrow">Reviews</span><h2>What our clients say</h2></div>
@@ -571,6 +610,8 @@ def services():
 </section>
 
 {chatgpt_proof()}
+
+{african_proof_graphic()}
 
 <section class="section alt" id="which">
   <div class="container narrow">
