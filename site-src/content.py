@@ -21,7 +21,7 @@ SOCIALS = [
     ("LinkedIn", "https://www.linkedin.com/in/rian-slabbert-2582ab188/", "linkedin"),
     ("Instagram", "https://www.instagram.com/getfound.za/", "instagram"),
     ("YouTube", "https://www.youtube.com/@get-found6025", "youtube"),
-    ("TikTok", "https://www.tiktok.com/@getfound2?lang=en", "tiktok"),
+    ("TikTok", "https://www.tiktok.com/@getfound2", "tiktok"),
     ("X", "https://x.com/RianSlabbe19436", "x"),
     ("Google Business Profile", MAPS, "google"),
 ]
