@@ -26,6 +26,13 @@ SOCIALS = [
     ("Google Business Profile", MAPS, "google"),
 ]
 CTA = "Get Your Free Visibility Audit"
+TAGLINE = "Get Found. Get Seen. Get Trusted. Get Chosen."
+from urllib.parse import quote as _q
+def wa(msg):
+    return "https://wa.me/27741242969?text=" + _q(msg)
+WA_PRICING = wa("Hi Get Found, please send me service and pricing information.")
+WA_GUIDE = wa("Hi Get Found, please send me the free 20 Quick Wins guide.")
+WA_DISCUSS = wa("Hi Get Found, I'd like to discuss my business's online visibility.")
 
 LOCAL_SEO_FEATURES = [
     "Comprehensive Google Business Profile update and optimisation",
@@ -92,7 +99,7 @@ FAQS = [
     ("Local SEO", "What is geo-grid rank tracking?",
      "Your Google Maps ranking changes depending on where the searcher is. Geo-grid tracking checks your ranking from a grid of points around your business and shows it as a heat map, so you can see exactly where you’re strong and where competitors are winning."),
     ("Local SEO", "How long does Local SEO take to work?",
-     "Many businesses see movement in Google Maps within the first few months, with stronger results building over time. How quickly depends on your competition, your starting point and your industry. We report monthly so you can see progress for yourself."),
+     "Your agreed initial setup is completed within seven days of us receiving payment, your business information and all necessary account access (our 7-Day Initial Implementation Commitment). Ongoing results then build over time, and how quickly depends on your competition, your starting point and your industry. We report monthly so you can see progress for yourself."),
     ("Local SEO", "Do Google reviews help Local SEO?",
      "Yes. The number, quality and freshness of your reviews, and how you respond to them, influence local visibility. Just as importantly, reviews influence whether people choose you. We help you ask for reviews consistently and respond to every one."),
     ("Local SEO", "What are local citations?",

@@ -157,7 +157,7 @@ def footer():
       <div>
         <a class="brand" href="/"><img src="/assets/img/logo-get-found.webp" width="88" height="64" alt="Get Found" loading="lazy"></a>
         <p>Local SEO &amp; AI SEO specialists. We help businesses get found on Google, Google Maps and AI search, so the right customers choose them.</p>
-        <p><strong style="color:#fff">Get Found. Get Chosen. Grow.</strong></p>
+        <p><strong style="color:#fff">{TAGLINE}</strong></p>
         <div class="socials">{soc}</div>
         <div class="badges">
           <img src="/assets/img/google-partner-badge.webp" width="300" height="286" alt="Google Partner badge" loading="lazy">
@@ -270,12 +270,13 @@ def hero(h1, lead, crumbs=None, eyebrow=None, buttons=True, compact=True, extra=
 </section>"""
 
 
-def cta_band(h2="How Visible Is Your Business Today?", text="Find out where you really show up on Google, Google Maps and AI search. Your free visibility audit is quick, honest and obligation-free."):
+def cta_band(h2="How Visible Is Your Business Today?", text="Taking action is your first competitive advantage. Find out where you really show up on Google, Google Maps and AI search. Your free visibility audit is quick, honest and obligation-free."):
     return f"""<section class="section dark glow center" id="cta">
   <div class="container narrow">
     <h2>{esc(html.unescape(h2))}</h2>
     <p class="lead">{esc(html.unescape(text))}</p>
     <div class="btn-row center"><a class="btn" href="/audit/">{CTA}</a><a class="btn ghost" href="{WHATSAPP}" target="_blank" rel="noopener">WhatsApp us</a></div>
+    <p class="cta-links"><a href="{WA_PRICING}" target="_blank" rel="noopener">Request service and pricing information</a><span aria-hidden="true">·</span><a href="{WA_GUIDE}" target="_blank" rel="noopener">Request the free 20 Quick Wins guide</a><span aria-hidden="true">·</span><a href="{WA_DISCUSS}" target="_blank" rel="noopener">Discuss your visibility requirements</a></p>
   </div>
 </section>"""
 
@@ -395,6 +396,92 @@ def african_proof_graphic():
 </section>"""
 
 
+def commitment_band():
+    return f"""<section class="section" id="seven-day">
+  <div class="container">
+    <div class="commit">
+      <div class="commit-badge" aria-hidden="true"><b>7</b><span>days</span></div>
+      <div>
+        <span class="eyebrow">Our 7-Day Initial Implementation Commitment</span>
+        <h2>We take action fast, so you can too.</h2>
+        <p>Once we have received your payment, the required business information and all necessary account access, we commit to completing your agreed initial setup and implementation within seven days. We believe in helping businesses establish their digital marketing foundations without unnecessary delays.</p>
+        <p class="fine">This commitment covers the agreed initial implementation only. It is not a guarantee of rankings, traffic, enquiries, leads or sales within seven days, and ongoing SEO work continues month by month.</p>
+      </div>
+    </div>
+  </div>
+</section>"""
+
+
+def foundations():
+    cards = [
+        ("Be found", "Improve your opportunities to be discovered on Google Search, Google Maps and your Google Business Profile, and in ChatGPT and other AI search platforms."),
+        ("Be seen and remembered", "Help potential customers discover, recognise and remember your business and its services, and stay relevant in an increasingly digital, AI-driven world."),
+        ("Be trusted", "Strengthen your online reputation with automated review requests, professional review responses and valuable feedback about your products and services."),
+        ("Stay active and ahead", "Consistent Local SEO activity keeps your Google Business Profile active and professionally optimised, giving you an opportunity to move ahead of competitors who aren&rsquo;t maintaining their digital presence."),
+        ("Save time and cost", "Intelligent automation, professional management and the right digital marketing tools reduce repetitive marketing and admin tasks, so you can focus on your core business. Where included in your package, an AI chatbot helps with enquiries, lead capture and information."),
+        ("Create more opportunities", "Build the foundations that support more relevant website traffic, more enquiries and leads, and customer acquisition, sales and sustainable business growth."),
+    ]
+    html_cards = "".join(f'<div class="step"><h3>{t}</h3><p>{d}</p></div>' for t, d in cards)
+    return f"""<section class="section alt" id="foundations">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">More visibility. More opportunities. More business.</span>
+      <h2>The digital foundations for more traffic, enquiries, leads and sales</h2>
+      <p class="lead">Every business owner wants to know how to be found, how to attract more customers and how to stay competitive. Get Found specialises in Local SEO, SEO and AI Search Optimisation to help you do exactly that.</p>
+    </div>
+    <div class="grid three">{html_cards}</div>
+    <p class="center fine" style="margin-top:1.4rem;color:var(--muted)">Deliverables depend on the package you choose. See <a href="/services/">Services &amp; Pricing</a> for exactly what&rsquo;s included.</p>
+  </div>
+</section>"""
+
+
+def action_section():
+    return f"""<section class="section" id="take-action">
+  <div class="container split" style="align-items:center">
+    <div>
+      <span class="eyebrow">The sooner you start, the sooner you can benefit</span>
+      <h2>Taking action is your first competitive advantage.</h2>
+      <p>Many businesses have a website and a Google Business Profile, but don&rsquo;t consistently maintain, optimise or develop them. Businesses that take proactive steps to improve their visibility, reputation, relevance and online activity are better positioned to compete.</p>
+      <p>While competitors may be standing still, you can be taking action.</p>
+      <div class="btn-row"><a class="btn" href="/audit/">{CTA}</a><a class="btn ghost" href="{WA_DISCUSS}" target="_blank" rel="noopener">Discuss your visibility</a></div>
+    </div>
+    <div class="card">
+      {ticks(["Don't allow your business to become invisible in a changing digital environment.", "Build your online presence today and create more opportunities for tomorrow.", "Give potential customers more reasons to find, trust and choose your business.", "The sooner you start, the sooner you can benefit."])}
+    </div>
+  </div>
+</section>"""
+
+
+def partnership_block(heading="A partnership for business growth"):
+    return f"""<section class="section alt" id="partnership">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Transparent. Professional. Realistic.</span>
+      <h2>{heading}</h2>
+      <p class="lead">Effective digital marketing creates opportunities. Effective customer service and sales processes help turn those opportunities into customers. Together, that&rsquo;s a partnership.</p>
+    </div>
+    <div class="grid two">
+      <div class="card"><h3>What Get Found delivers</h3><p>We professionally deliver the agreed services:</p>{ticks(["Initial setup and implementation", "Optimisation and consistent activity", "Intelligent automation", "Clear, regular reporting"])}</div>
+      <div class="card"><h3>What helps you turn opportunities into customers</h3><p>Your business plays a part too:</p>{ticks(["Fast enquiry response times", "Great products and services", "Competitive pricing and clear communication", "Sales follow-ups and excellent customer service"])}</div>
+    </div>
+    <p class="center" style="max-width:820px;margin:1.8rem auto 0;color:var(--muted)">Every business, industry, location and competitive environment is different, so results and timelines vary. They depend on factors such as existing online visibility, industry competition, market demand, website quality, business reputation, search behaviour, geographic location, customer service, pricing and sales effectiveness. We don&rsquo;t guarantee specific rankings, traffic volumes, numbers of enquiries, sales or financial returns. What we do commit to is professional delivery, transparency and regular reporting.</p>
+  </div>
+</section>"""
+
+
+def onboarding_steps():
+    return """<section class="section" id="onboarding">
+  <div class="container">
+    <div class="section-head"><span class="eyebrow">How we get started</span><h2>From &ldquo;yes&rdquo; to up and running</h2><p class="lead">Three clear steps, with no unnecessary delays.</p></div>
+    <div class="grid three steps">
+      <div class="step"><h3>Choose and discuss</h3><p>Pick Local SEO or SEO + AI SEO, or talk to us about your business&rsquo;s visibility requirements first.</p></div>
+      <div class="step"><h3>Send what we need</h3><p>Your payment, the required business information and all necessary account access.</p></div>
+      <div class="step"><h3>We implement and keep going</h3><p>Your agreed initial setup is completed within seven days. Ongoing optimisation and monthly reporting then continue.</p></div>
+    </div>
+  </div>
+</section>"""
+
+
 POSTS_SORTED = sorted(POSTS, key=lambda p: p["published"], reverse=True)
 
 # --------------------------------------------------------------------------- pages
@@ -403,7 +490,7 @@ def home():
 <div class="grid two">
   <article class="card">
     <h3>Local SEO</h3>
-    <p>For businesses that win customers in their area. Be the business people find on Google Search and Google Maps, and the one they choose.</p>
+    <p>For businesses that win customers in their area. Keep your Google Business Profile active, be found on Google Search and Google Maps, and give customers more reasons to choose you.</p>
     {ticks(["Google Business Profile optimisation and management", "Weekly posts, video posts and photo uploads", "Review management and review-generation automation", "Geo-grid and website rank tracking, with monthly reporting"])}
     <div class="price">From R6,000<small> / month</small></div>
     <div class="setup">South Africa · once-off setup R3,000</div>
@@ -412,7 +499,7 @@ def home():
   <article class="card featured">
     <span class="badge">LOCAL SEO + MORE</span>
     <h3>SEO + AI SEO</h3>
-    <p>Everything in Local SEO, plus a full SEO strategy and AI search optimisation, so you&rsquo;re found when customers ask ChatGPT and other AI tools too.</p>
+    <p>Everything in Local SEO, plus a full SEO strategy and AI search optimisation, so you&rsquo;re found across your region and nationally, and when customers ask ChatGPT and other AI tools too.</p>
     {ticks(["Custom SEO strategy and up to 300 tracked keywords", "Up to three page improvements a month and ongoing technical SEO", "One SEO-optimised blog article a month", "AI search and answer-focused content optimisation"])}
     <div class="price">From R12,000<small> / month</small></div>
     <div class="setup">South Africa · once-off setup R5,000</div>
@@ -424,7 +511,7 @@ def home():
     steps = """
 <div class="grid three steps">
   <div class="step"><h3>Free Visibility Audit</h3><p>We look at where your business shows up today on Google Search, Google Maps and AI search, and where your competitors are beating you to it.</p></div>
-  <div class="step"><h3>Fix, build, optimise</h3><p>We get our hands dirty: your Google Business Profile, listings, website, content and reviews, starting with the 20% of work that drives the next 80% of growth.</p></div>
+  <div class="step"><h3>Fix, build, optimise</h3><p>We get our hands dirty: your Google Business Profile, listings, website, content and reviews. Your agreed initial setup is completed within seven days of receiving payment, your business information and account access.</p></div>
   <div class="step"><h3>Track and grow</h3><p>Clear monthly reporting, ongoing optimisation and a team that picks up the phone. You&rsquo;ll always know what we did and what it&rsquo;s done for you.</p></div>
 </div>"""
 
@@ -444,11 +531,12 @@ def home():
     body = f"""
 <section class="hero" id="top">
   <div class="container">
-    <span class="eyebrow">Local SEO &amp; AI SEO Specialists</span>
+    <span class="eyebrow">Local SEO &middot; SEO &middot; AI Search Optimisation</span>
     <h1>Get Found on Google. Google Maps. And AI&nbsp;Search.</h1>
-    <p class="lead">Your customers are searching right now, on Google, on the map and in tools like ChatGPT. We make sure it&rsquo;s your business they find, trust and choose.</p>
-    <div class="btn-row center"><a class="btn" href="/audit/">{CTA}</a><a class="btn ghost" href="/services/">See services &amp; pricing</a></div>
-    <p class="tagline">Get Found. Get Chosen. <span>Grow.</span></p>
+    <p class="lead">More visibility. More opportunities. More business. We build the digital foundations for more traffic, enquiries, leads and sales, so potential customers can find, trust and choose your business on Google, Google Maps and AI search like ChatGPT.</p>
+    <div class="btn-row center"><a class="btn" href="/audit/">{CTA}</a><a class="btn ghost" href="/services/">See services &amp; pricing</a><a class="btn ghost" href="{WHATSAPP}" target="_blank" rel="noopener">WhatsApp us</a></div>
+    <p class="tagline">Get Found. Get Seen. Get Trusted. <span>Get Chosen.</span></p>
+    <p class="tagline-sub">The sooner you start, the sooner you can benefit.</p>
     <figure class="hero-video">
       <video controls playsinline preload="none" poster="/assets/video/welcome-poster.webp" width="1280" height="720" aria-label="Welcome to Get Found, a video introduction from Isabella">
         <source src="/assets/video/welcome-get-found.mp4" type="video/mp4">
@@ -470,6 +558,10 @@ def home():
   </div>
 </section>
 
+{commitment_band()}
+
+{foundations()}
+
 <section class="section" id="how-we-help">
   <div class="container">
     <div class="section-head">
@@ -481,6 +573,8 @@ def home():
   </div>
 </section>
 
+{action_section()}
+
 <section class="section alt" id="about">
   <div class="container split">
     <div class="frame"><img src="/assets/img/isabella-get-found.webp" width="682" height="627" alt="A member of the Get Found team working on a laptop in a bright office" loading="lazy"></div>
@@ -489,7 +583,7 @@ def home():
       <h2>About Get Found</h2>
       <p>Get Found is a Cape Town based team of Local SEO and AI SEO specialists. Since 2018 we&rsquo;ve helped businesses in South Africa, Europe and Asia get found by customers who are ready to buy.</p>
       <p>We work with SMEs that want straightforward, measurable growth, and with web developers and agencies who need an SEO partner they can rely on. Because our work is done from South Africa, UK and US clients get the same service at a cost-effective price.</p>
-      <p>No jargon. No smoke and mirrors. Just practical work that gets you more visibility, more trust and more enquiries.</p>
+      <p>No jargon. No smoke and mirrors. Just practical work that gets you more visibility, more trust and more opportunities for enquiries.</p>
       <div class="btn-row"><a class="btn" href="/contact/">Talk to us</a><a class="btn ghost" href="/markets/south-africa/">Our markets</a></div>
     </div>
   </div>
@@ -536,6 +630,8 @@ def home():
   </div>
 </section>
 
+{partnership_block()}
+
 <section class="section" id="faqs">
   <div class="container narrow">
     <div class="section-head"><span class="eyebrow">FAQs</span><h2>Questions we&rsquo;re asked most</h2></div>
@@ -575,7 +671,7 @@ def services():
 <p style="margin-top:1rem" class="form-note">We use regional pricing rather than direct currency conversion. South African pricing is built around the local SME market; UK and US pricing is built for those markets and stays highly competitive. It&rsquo;s the same product, and the work is done from South Africa, which is what keeps it cost-effective.</p>"""
     faq_items = [f for f in FAQS if f[0] in ("Services", "Pricing")]
     body = hero("Local SEO &amp; AI SEO Services and Pricing",
-                "Two clear packages. Start with Local SEO to dominate Google Maps, or go all-in with SEO + AI SEO to be found everywhere your customers search.",
+                "Two clear packages that build the digital foundations for more visibility, traffic, enquiries and leads. Start with Local SEO, or go all-in with SEO + AI SEO to be found everywhere your customers search.",
                 crumbs=[("Services & Pricing", None)], eyebrow="Services & Pricing") + f"""
 <section class="section">
   <div class="container">
@@ -589,7 +685,7 @@ def services():
         <img class="card-img" src="/assets/img/local-seo-map.webp" width="694" height="324" alt="Local SEO: map pins showing a business found in local search" loading="lazy">
         <span class="tag" style="align-self:flex-start;margin-bottom:.6rem">Local &amp; regional exposure</span>
         <h2 style="font-size:1.7rem">Local SEO</h2>
-        <p>Get found on Google Search and Google Maps by customers in your area, and give them reasons to choose you.</p>
+        <p>Keep your Google Business Profile active and professionally optimised, so more customers can find you on Google Search and Google Maps, recognise your brand, read your reviews and get in touch.</p>
         <div class="price"><span class="amt" data-za="R6,000" data-uk="£350" data-us="$450">R6,000</span><small> / month</small></div>
         <div class="setup" data-za="South Africa · once-off setup R3,000" data-uk="United Kingdom · once-off setup £200" data-us="United States · once-off setup $300">South Africa · once-off setup R3,000</div>
         {ticks(LOCAL_SEO_FEATURES)}
@@ -599,19 +695,29 @@ def services():
         <span class="badge">EVERYTHING IN LOCAL SEO, AND MORE</span>
         <span class="tag" style="align-self:flex-start;margin-bottom:.6rem">National exposure</span>
         <h2 style="font-size:1.7rem">SEO + AI SEO</h2>
-        <p>Add a full SEO strategy and AI search optimisation, so you&rsquo;re visible in Google results, on the map and in tools like ChatGPT, Claude and Perplexity.</p>
+        <p>Strengthen your website&rsquo;s visibility, attract more organic traffic and be discovered across your region and nationally, in Google results and in tools like ChatGPT, Claude and Perplexity, with more opportunities to generate leads.</p>
         <div class="price"><span class="amt" data-za="R12,000" data-uk="£650" data-us="$750">R12,000</span><small> / month</small></div>
         <div class="setup" data-za="South Africa · once-off setup R5,000" data-uk="United Kingdom · once-off setup £300" data-us="United States · once-off setup $400">South Africa · once-off setup R5,000</div>
         {ticks(AI_SEO_FEATURES)}
         <a class="btn" href="/audit/">{CTA}</a>
       </article>
     </div>
+    <div class="flows">
+      <p class="flow"><b>Local SEO</b><span>Consistent Google Business Profile activity</span><i>&rarr;</i><span>Google Maps visibility</span><i>&rarr;</i><span>Brand awareness</span><i>&rarr;</i><span>Customer reviews and local relevance</span><i>&rarr;</i><span>More opportunities for enquiries</span></p>
+      <p class="flow"><b>SEO + AI SEO</b><span>Website visibility</span><i>&rarr;</i><span>Organic traffic</span><i>&rarr;</i><span>Regional and national search visibility</span><i>&rarr;</i><span>AI search discovery</span><i>&rarr;</i><span>More opportunities for leads</span></p>
+    </div>
   </div>
 </section>
+
+{commitment_band()}
+
+{onboarding_steps()}
 
 {chatgpt_proof()}
 
 {african_proof_graphic()}
+
+{partnership_block("Shared responsibilities and realistic expectations")}
 
 <section class="section alt" id="which">
   <div class="container narrow">

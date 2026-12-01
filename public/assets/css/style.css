@@ -315,3 +315,25 @@ textarea { min-height: 140px; resize: vertical; }
 .gfx { margin: 0; max-width: 460px; margin-inline: auto; }
 .gfx img { width: 100%; height: auto; border-radius: 20px; box-shadow: 0 24px 60px rgba(10, 14, 60, .3); display: block; }
 .section.alt .shot { box-shadow: 0 24px 60px rgba(10, 14, 60, .22); border-color: var(--line); }
+
+/* Messaging update: tagline, commitment, flows */
+.hero .tagline-sub { margin-top: .5rem; color: #d6d9ee; font-size: 1rem; }
+.hero .tagline { margin-top: 2rem; font-size: 1.2rem; }
+.commit { background: #000; color: #fff; border-radius: var(--radius-lg); padding: clamp(28px, 4vw, 48px); display: grid; grid-template-columns: auto 1fr; gap: clamp(20px, 4vw, 44px); align-items: center; position: relative; overflow: hidden; isolation: isolate; }
+.commit::before { content: ""; position: absolute; left: -10%; bottom: -90%; width: 70%; aspect-ratio: 1; background: radial-gradient(circle, rgba(35,61,255,.9), rgba(35,61,255,0) 62%); z-index: -1; }
+.commit h2 { color: #fff; margin: .2rem 0 .8rem; }
+.commit p { color: #d6d9ee; max-width: 760px; }
+.commit .fine { font-size: .88rem; color: #aab0cf; margin-bottom: 0; }
+.commit .eyebrow { color: #9fb0ff; }
+.commit-badge { width: 120px; height: 120px; border-radius: 50%; background: var(--blue); display: flex; flex-direction: column; align-items: center; justify-content: center; line-height: 1; box-shadow: 0 0 40px rgba(35,61,255,.6); }
+.commit-badge b { font-size: 3.4rem; font-weight: 600; }
+.commit-badge span { font-size: .85rem; letter-spacing: .14em; text-transform: uppercase; margin-top: 2px; }
+@media (max-width: 700px) { .commit { grid-template-columns: 1fr; } .commit-badge { width: 96px; height: 96px; } .commit-badge b { font-size: 2.6rem; } }
+.cta-links { margin-top: 1.4rem; font-size: .9rem; display: flex; flex-wrap: wrap; justify-content: center; gap: 6px 14px; color: #8e9cff; }
+.cta-links a { color: #c9cde0; }
+.cta-links a:hover { color: #fff; }
+.flows { margin-top: 2.2rem; display: grid; gap: 14px; }
+.flow { margin: 0; display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px; background: var(--light); border: 1px solid var(--line); border-radius: var(--radius); padding: 14px 18px; font-size: .88rem; }
+.flow b { background: var(--blue); color: #fff; border-radius: 999px; padding: 4px 12px; font-size: .78rem; }
+.flow span { background: #fff; border: 1px solid var(--line); border-radius: 999px; padding: 4px 12px; }
+.flow i { color: var(--blue); font-style: normal; font-weight: 600; }
