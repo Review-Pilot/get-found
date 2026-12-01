@@ -207,7 +207,7 @@ def build():
     <div class="ring"><img src="assets/rian-square.jpg" alt="Rian, founder of Get Found"></div>
     <p><b>A quick-start guide by Rian</b><br>Founder, Get Found &middot; Cape Town</p>
   </div>
-  <div class="cover-tag">Get Found. Get Chosen. Grow.</div>
+  <div class="cover-tag">Get Found. Get Seen. Get Trusted. Get Chosen.</div>
 </section>""")
 
     # 2 intro
@@ -234,7 +234,12 @@ def build():
     <li>Your <b>website login</b>, or the person who looks after your site</li>
     <li>Your <b>smartphone</b>, for photos and for testing your site</li>
   </ul>
-  <div class="reality"><b>A reality check:</b> no one can promise you the number-one spot, not us and not anyone else. Every business and every area is different. But these 20 steps cover what matters most, and the sooner you start, the sooner you can start seeing results.</div>
+  <div class="why-box">
+    <h4>Why this matters</h4>
+    <p>Customers now search on <b>Google</b>, <b>Google Maps</b> and <b>AI platforms like ChatGPT</b>. To be found, businesses need to stay active, visible, relevant and trusted, because the digital environment is more competitive every year.</p>
+    <p>These 20 Quick Wins are practical starting points for building a stronger online presence, and for creating more opportunities for <b>traffic, enquiries, leads and sales</b>. The sooner you start, the sooner you can benefit.</p>
+  </div>
+  <div class="reality"><b>Realistic expectations:</b> every business, industry and area is different, so results and timelines vary, and no one can guarantee rankings, traffic, enquiries or sales. But taking action is your first competitive advantage.</div>
 """, 2, "Welcome"))
 
     pages.append(page(part_band(1, with_map=True) + cards(1, 2, 3), 3, "Part 1 · Google Business Profile"))
@@ -270,6 +275,29 @@ def build():
   <p class="fine">These are general tips. Google and AI tools change often, so check Google&rsquo;s own help pages if something looks different on your screen.</p>
 """, 10, "Checklist"))
 
+    # 11 closing: next step
+    pages.append(page(f"""
+  <span class="eyebrow">Where to from here</span>
+  <h2>Taking action is your first competitive advantage.</h2>
+  <p class="lead">Many businesses have a website and a Google Business Profile but don&rsquo;t consistently maintain, optimise or develop them. The sooner you start, the sooner you can benefit.</p>
+  <div class="trio">
+    <div class="mini"><b>1</b><h4>Stronger visibility</h4><p>Be easier to discover on Google, Google Maps and AI search.</p></div>
+    <div class="mini"><b>2</b><h4>Stronger reputation</h4><p>Build trust with reviews, replies and a consistently active profile.</p></div>
+    <div class="mini"><b>3</b><h4>More opportunities</h4><p>Create more chances for website traffic, enquiries, leads and sales.</p></div>
+  </div>
+  <h3 class="sec">How Get Found can help</h3>
+  <p>Implementing all 20 wins takes time, and so does keeping up the activity afterwards. That&rsquo;s where we come in. We specialise in <b>Local SEO, SEO and AI Search Optimisation</b>, and we offer two clear packages:</p>
+  <div class="two-pk">
+    <div class="pk"><h4>Local SEO</h4><p>Keeps your Google Business Profile active and professionally optimised, with review management, geo-location rank tracking and monthly reporting.</p></div>
+    <div class="pk hot"><h4>SEO + AI SEO</h4><p>Everything in Local SEO, plus a custom SEO strategy, monthly website improvements, blog content and AI search optimisation.</p></div>
+  </div>
+  <div class="seven">
+    <div class="seven-badge"><b>7</b><span>days</span></div>
+    <div><h4>Our 7-Day Initial Implementation Commitment</h4><p>Once we have received your payment, the required business information and all necessary account access, we commit to completing your agreed initial setup and implementation within seven days. This covers the initial setup only. It is not a guarantee of rankings, traffic, enquiries, leads or sales, and ongoing SEO work continues month by month.</p></div>
+  </div>
+  <div class="reality"><b>Want to talk it through?</b> Message us on WhatsApp on <b>{PHONE}</b> and we&rsquo;ll happily discuss your business&rsquo;s visibility. Package deliverables are listed on our Services &amp; Pricing page at {SITE}.</div>
+""", 11, "Next steps"))
+
     # 11 CTA
     pages.append(f"""
 <section class="page cta">
@@ -278,19 +306,19 @@ def build():
   <div class="cta-main">
     <span class="pill">Want a hand?</span>
     <h2>Rather have us<br>do it for you?</h2>
-    <p class="sub">We&rsquo;re customer-driven and customer-focused. Once you&rsquo;ve paid and we have your information, we get started straight away and turn the job around in under 7 days.</p>
+    <p class="sub">We&rsquo;re customer-driven and customer-focused. Once we have your payment, business information and account access, we complete your agreed initial setup within seven days.</p>
     <div class="cta-box">
       <b>Get your free visibility audit</b>
       <span>See how visible your business is on Google, Google Maps and AI search today.</span>
       <a>{SITE}</a>
     </div>
-    <div class="contact"><span>WhatsApp / call <b>{PHONE}</b></span><span>{EMAIL}</span><span>11 Grove Avenue, Claremont, Cape Town</span></div>
+    <div class="contact"><span>WhatsApp us on <b>{PHONE}</b></span><span>{EMAIL}</span><span>11 Grove Avenue, Claremont, Cape Town</span></div>
   </div>
   <div class="cta-photos">
     <div class="ring small"><img src="assets/rian-square.jpg" alt="Rian"></div>
     <img class="map" src="assets/local-seo-map.jpg" alt="Local SEO">
   </div>
-  <div class="cover-tag">Get Found. Get Chosen. Grow.</div>
+  <div class="cover-tag">Get Found. Get Seen. Get Trusted. Get Chosen.</div>
 </section>""")
 
     css = (HERE / "ebook.css").read_text()

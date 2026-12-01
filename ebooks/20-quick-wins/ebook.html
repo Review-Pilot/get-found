@@ -122,6 +122,25 @@ h1, h2, h3, h4, p, ul, ol { margin: 0; }
 .notes { background: var(--light); border-radius: 5mm; padding: 5mm 7mm 6mm; flex: 1; display: flex; flex-direction: column; min-height: 40mm; }
 .notes h4 { font-size: 10.5pt; font-weight: 600; color: var(--blue); margin-bottom: 2mm; }
 .notes .lines { flex: 1; background-image: repeating-linear-gradient(to bottom, transparent 0, transparent 8.2mm, #c9cde0 8.2mm, #c9cde0 8.4mm); }
+
+.why-box { background: #000; color: #fff; border-radius: 4mm; padding: 4.5mm 6mm; position: relative; overflow: hidden; }
+.why-box::before { content: ""; position: absolute; right: -25mm; bottom: -55mm; width: 100mm; height: 100mm; background: radial-gradient(circle, rgba(35,61,255,.8), rgba(35,61,255,0) 62%); }
+.why-box > * { position: relative; }
+.why-box h4 { font-size: 11pt; font-weight: 600; margin-bottom: 1.5mm; color: #9fb0ff; }
+.why-box p { font-size: 9.4pt; line-height: 1.5; color: #e6e9ff; margin-bottom: 1.6mm; }
+.why-box p:last-child { margin-bottom: 0; }
+.why-box b { color: #fff; }
+.two-pk { display: grid; grid-template-columns: 1fr 1fr; gap: 4mm; }
+.pk { border: 1px solid var(--line); border-radius: 4mm; padding: 4mm 5mm; }
+.pk.hot { border: 1.5px solid var(--blue); background: var(--tint); }
+.pk h4 { font-size: 11pt; font-weight: 600; color: var(--blue); margin-bottom: 1mm; }
+.pk p { font-size: 9pt; line-height: 1.45; color: var(--ink); }
+.seven { display: flex; gap: 6mm; align-items: center; background: #000; color: #fff; border-radius: 4mm; padding: 5mm 6mm; }
+.seven h4 { font-size: 11pt; font-weight: 600; margin-bottom: 1.5mm; }
+.seven p { font-size: 8.8pt; line-height: 1.5; color: #d6d9ee; }
+.seven-badge { flex: none; width: 22mm; height: 22mm; border-radius: 50%; background: var(--blue); display: flex; flex-direction: column; align-items: center; justify-content: center; line-height: 1; }
+.seven-badge b { font-size: 26pt; font-weight: 600; }
+.seven-badge span { font-size: 7pt; letter-spacing: .12em; text-transform: uppercase; }
 </style></head><body>
 <section class="page cover">
   <div class="glow"></div>
@@ -136,7 +155,7 @@ h1, h2, h3, h4, p, ul, ol { margin: 0; }
     <div class="ring"><img src="assets/rian-square.jpg" alt="Rian, founder of Get Found"></div>
     <p><b>A quick-start guide by Rian</b><br>Founder, Get Found &middot; Cape Town</p>
   </div>
-  <div class="cover-tag">Get Found. Get Chosen. Grow.</div>
+  <div class="cover-tag">Get Found. Get Seen. Get Trusted. Get Chosen.</div>
 </section>
 <section class="page ">
   <div class="runhead"><span>Welcome</span><span>20 Quick Wins</span></div>
@@ -163,7 +182,12 @@ h1, h2, h3, h4, p, ul, ol { margin: 0; }
     <li>Your <b>website login</b>, or the person who looks after your site</li>
     <li>Your <b>smartphone</b>, for photos and for testing your site</li>
   </ul>
-  <div class="reality"><b>A reality check:</b> no one can promise you the number-one spot, not us and not anyone else. Every business and every area is different. But these 20 steps cover what matters most, and the sooner you start, the sooner you can start seeing results.</div>
+  <div class="why-box">
+    <h4>Why this matters</h4>
+    <p>Customers now search on <b>Google</b>, <b>Google Maps</b> and <b>AI platforms like ChatGPT</b>. To be found, businesses need to stay active, visible, relevant and trusted, because the digital environment is more competitive every year.</p>
+    <p>These 20 Quick Wins are practical starting points for building a stronger online presence, and for creating more opportunities for <b>traffic, enquiries, leads and sales</b>. The sooner you start, the sooner you can benefit.</p>
+  </div>
+  <div class="reality"><b>Realistic expectations:</b> every business, industry and area is different, so results and timelines vary, and no one can guarantee rankings, traffic, enquiries or sales. But taking action is your first competitive advantage.</div>
 </div>
   <div class="runfoot"><span>Get Found &middot; Local SEO &amp; AI SEO &middot; Cape Town</span><span>2</span></div>
 </section>
@@ -458,23 +482,48 @@ h1, h2, h3, h4, p, ul, ol { margin: 0; }
 </div>
   <div class="runfoot"><span>Get Found &middot; Local SEO &amp; AI SEO &middot; Cape Town</span><span>10</span></div>
 </section>
+<section class="page ">
+  <div class="runhead"><span>Next steps</span><span>20 Quick Wins</span></div>
+  <div class="content">
+  <span class="eyebrow">Where to from here</span>
+  <h2>Taking action is your first competitive advantage.</h2>
+  <p class="lead">Many businesses have a website and a Google Business Profile but don&rsquo;t consistently maintain, optimise or develop them. The sooner you start, the sooner you can benefit.</p>
+  <div class="trio">
+    <div class="mini"><b>1</b><h4>Stronger visibility</h4><p>Be easier to discover on Google, Google Maps and AI search.</p></div>
+    <div class="mini"><b>2</b><h4>Stronger reputation</h4><p>Build trust with reviews, replies and a consistently active profile.</p></div>
+    <div class="mini"><b>3</b><h4>More opportunities</h4><p>Create more chances for website traffic, enquiries, leads and sales.</p></div>
+  </div>
+  <h3 class="sec">How Get Found can help</h3>
+  <p>Implementing all 20 wins takes time, and so does keeping up the activity afterwards. That&rsquo;s where we come in. We specialise in <b>Local SEO, SEO and AI Search Optimisation</b>, and we offer two clear packages:</p>
+  <div class="two-pk">
+    <div class="pk"><h4>Local SEO</h4><p>Keeps your Google Business Profile active and professionally optimised, with review management, geo-location rank tracking and monthly reporting.</p></div>
+    <div class="pk hot"><h4>SEO + AI SEO</h4><p>Everything in Local SEO, plus a custom SEO strategy, monthly website improvements, blog content and AI search optimisation.</p></div>
+  </div>
+  <div class="seven">
+    <div class="seven-badge"><b>7</b><span>days</span></div>
+    <div><h4>Our 7-Day Initial Implementation Commitment</h4><p>Once we have received your payment, the required business information and all necessary account access, we commit to completing your agreed initial setup and implementation within seven days. This covers the initial setup only. It is not a guarantee of rankings, traffic, enquiries, leads or sales, and ongoing SEO work continues month by month.</p></div>
+  </div>
+  <div class="reality"><b>Want to talk it through?</b> Message us on WhatsApp on <b>074 124 2969</b> and we&rsquo;ll happily discuss your business&rsquo;s visibility. Package deliverables are listed on our Services &amp; Pricing page at www.get-found.co.za.</div>
+</div>
+  <div class="runfoot"><span>Get Found &middot; Local SEO &amp; AI SEO &middot; Cape Town</span><span>11</span></div>
+</section>
 <section class="page cta">
   <div class="glow"></div>
   <img class="logo" src="assets/logo.png" alt="Get Found">
   <div class="cta-main">
     <span class="pill">Want a hand?</span>
     <h2>Rather have us<br>do it for you?</h2>
-    <p class="sub">We&rsquo;re customer-driven and customer-focused. Once you&rsquo;ve paid and we have your information, we get started straight away and turn the job around in under 7 days.</p>
+    <p class="sub">We&rsquo;re customer-driven and customer-focused. Once we have your payment, business information and account access, we complete your agreed initial setup within seven days.</p>
     <div class="cta-box">
       <b>Get your free visibility audit</b>
       <span>See how visible your business is on Google, Google Maps and AI search today.</span>
       <a>www.get-found.co.za</a>
     </div>
-    <div class="contact"><span>WhatsApp / call <b>074 124 2969</b></span><span>rian@get-found.co.za</span><span>11 Grove Avenue, Claremont, Cape Town</span></div>
+    <div class="contact"><span>WhatsApp us on <b>074 124 2969</b></span><span>rian@get-found.co.za</span><span>11 Grove Avenue, Claremont, Cape Town</span></div>
   </div>
   <div class="cta-photos">
     <div class="ring small"><img src="assets/rian-square.jpg" alt="Rian"></div>
     <img class="map" src="assets/local-seo-map.jpg" alt="Local SEO">
   </div>
-  <div class="cover-tag">Get Found. Get Chosen. Grow.</div>
+  <div class="cover-tag">Get Found. Get Seen. Get Trusted. Get Chosen.</div>
 </section></body></html>
