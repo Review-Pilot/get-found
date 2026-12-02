@@ -177,3 +177,6 @@ POST_SEO_TITLES = {
     "growth-strategies-for-small-businesses": "Growth Strategies Every Small Business Should Know",
     "local-vs-global-seo-south-african-market": "Local vs Global SEO in the South African Market",
 }
+
+# Fise AI chatbot widget (added to every page). The key is the public widget key.
+CHATBOT_SNIPPET = '<script src="https://www.fiseai.co.za/widget.js?v=20260830-free-plan-1" data-chatbot-key="fise__qx0Uofu7XP5WGTNy7v3nSpNneY2pQS6"></script>'

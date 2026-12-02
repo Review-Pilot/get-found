@@ -241,6 +241,7 @@ def page(path, title, desc, body, schema=None, og="/assets/img/og-image.png", og
 </main>
 {footer()}
 <script src="/assets/js/main.js?v={ver('assets/js/main.js')}" defer></script>
+{CHATBOT_SNIPPET}
 </body>
 </html>
 """
