@@ -178,5 +178,5 @@ POST_SEO_TITLES = {
     "local-vs-global-seo-south-african-market": "Local vs Global SEO in the South African Market",
 }
 
-# Fise AI chatbot widget (added to every page). The key is the public widget key.
-CHATBOT_SNIPPET = '<script src="https://www.fiseai.co.za/widget.js?v=20260830-free-plan-1" data-chatbot-key="fise__qx0Uofu7XP5WGTNy7v3nSpNneY2pQS6"></script>'
+# Fise AI chatbot widget "Fin" for Get-Found (added to every page). The key is the public widget key.
+CHATBOT_SNIPPET = '<script src="https://www.fiseai.co.za/widget.js?v=20260830-free-plan-1" data-chatbot-key="fise_fkU-3OD2EjvjOmc_qX7UP1nkxQe14xLD"></script>'
